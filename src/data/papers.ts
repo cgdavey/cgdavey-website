@@ -1,0 +1,350 @@
+export type PaperType =
+  | 'Review'
+  | 'Perspective'
+  | 'Editorial'
+  | 'Clinical Focus'
+  | 'Personal View'
+  | 'Commentary'
+
+export interface Paper {
+  id: string
+  title: string
+  authors: string[]
+  journal: string
+  year: number
+  volume?: string
+  issue?: string
+  pages?: string
+  doi: string
+  abstract: string
+  overview: string
+  type: PaperType
+  pdfFile: string
+  openAccess?: boolean
+  bibtex: string
+}
+
+export const papers: Paper[] = [
+  {
+    id: 'davey-badcock-2025-entropy',
+    title:
+      'Disorder at the synapse: How the active inference framework unifies competing perspectives on depression',
+    authors: ['Christopher G. Davey', 'Paul B. Badcock'],
+    journal: 'Entropy',
+    year: 2025,
+    volume: '27',
+    issue: '9',
+    pages: '970',
+    doi: '10.3390/e27090970',
+    type: 'Review',
+    openAccess: true,
+    pdfFile: 'davey-badcock-2025-entropy.pdf',
+    overview: 'I wrote this as a companion piece to the paper I published in Neuroscience and Biobehavioral Reviews in the same year. I had written way too much for that paper, and realised it had gotten unwieldly. I saved the treatment implications of the active inference framework for depression for this paper, helped with the perspectives of my friend and colleague, Paul Badcock. One of the themes I keep returning to is the tendency of people in the field to apply a dualistic framework to mental illnesses like depression: it is either seen as a psychological response to the social environment or as a brain disorder. Treatments should by either psychosocial or biological. I believe very strongly that this dichotomy is a false one.',
+    abstract:
+      'Depression is one of the most disabling of all disorders across the community, yet many aspects of the disorder remain contentious. Psychosocial and biological perspectives are often placed in opposition to one another, which in part reflects a failure of our explanatory frameworks. The active inference account of brain function breaks down this dualism, demonstrating that bodily processes are deeply integrated with the social world. It shows us that there is no contradiction in understanding depression as a product of the social environment at the same time as having a brain basis and manifesting in biological symptoms. From an active inference perspective, depression can be thought of as a synaptopathy: a disorder that arises from alterations to the excitatory-inhibitory balance enacted at the synapse, reflecting the interoceptive precision-weightings that have changed in the context of psychosocial instability. Therapies that alleviate depressive symptoms act at different levels of the active inference framework to re-weight precision estimates and the confidence we have in our predictions.',
+    bibtex: `@article{davey2025disorder,
+  title={Disorder at the synapse: How the active inference framework unifies competing perspectives on depression},
+  author={Davey, Christopher G. and Badcock, Paul B.},
+  journal={Entropy},
+  volume={27},
+  number={9},
+  pages={970},
+  year={2025},
+  publisher={MDPI},
+  doi={10.3390/e27090970}
+}`,
+  },
+  {
+    id: 'davey-2025-body-intervenes',
+    title: "The body intervenes: How active inference explains depression's clinical presentation",
+    authors: ['Christopher G. Davey'],
+    journal: 'Neuroscience and Biobehavioral Reviews',
+    year: 2025,
+    volume: '175',
+    pages: '106229',
+    doi: '10.1016/j.neubiorev.2025.106229',
+    type: 'Review',
+    openAccess: true,
+    pdfFile: 'davey-2025-body-intervenes.pdf',
+    overview: `This paper represents my thinking about how the active inference framework can explain the clinical presentation of depression. I have long thought that depression is fundamentally somatic at the same time as being embedded in the social environment. I didn't have a good theoretical framework to make sense of that intuition. The active inference framework filled that gap for me. I don't know that I say much that is new here: it is more a synthesis of the ideas of others, including Barrett, Seth, Stephan and Solms. If there is an original contribution, it is that depression is especially a disorder of interoceptive processes that have extended time courses, such as those that underlie sleep, appetite and energy levels.`,
+    abstract:
+      'The low mood that characterises depression is accompanied by changes in bodily processes, manifested in symptoms such as insomnia, reduced appetite and fatigue. The active inference framework provides an explanation as to how mood-related symptoms are linked. It suggests that affective experiences arise from predictions about interoceptive states and their corresponding prediction errors, with the relative influence of each modified by precision weighting. Moods reflect long-term predictions about the state of the body, incorporating parameters related to sleep, appetite and energy levels. Depression emerges from the interplay between reduced confidence in long-term prospects and heightened expectation of shorter-term negative affect, which sees a re-weighting of the precision of interoceptive prediction errors. The ensuing bodily changes contribute to the emergence of depressed mood; and underpin disturbances in shorter-term interoceptive predictions and the experience of emotions such as anxiety and irritability.',
+    bibtex: `@article{davey2025body,
+  title={The body intervenes: How active inference explains depression's clinical presentation},
+  author={Davey, Christopher G.},
+  journal={Neuroscience and Biobehavioral Reviews},
+  volume={175},
+  pages={106229},
+  year={2025},
+  publisher={Elsevier},
+  doi={10.1016/j.neubiorev.2025.106229}
+}`,
+  },
+  {
+    id: 'davey-2024-jaspers-friston',
+    title: 'Understanding and explaining depression: From Karl Jaspers to Karl Friston',
+    authors: ['Christopher G. Davey'],
+    journal: 'Australian & New Zealand Journal of Psychiatry',
+    year: 2024,
+    volume: '58',
+    issue: '1',
+    pages: '5–9',
+    doi: '10.1177/00048674231219178',
+    type: 'Editorial',
+    pdfFile: 'davey-2024-jaspers-friston.pdf',
+    overview: `As editor of the Australian & New Zealand Journal of Psychiatry, I rotated the task of writing the editorials among the editors. Leading up to this editorial, I had decided to step down from the editorship, and this was to be my last one. The deadline for it was shortly after I had given the Beattie Smith lecture at the University of Melbourne, and I thought it was a good idea to use my lecture notes for the piece. It was perhaps a little self-indulgent to publish my lecture, but I am glad I took the opportunity. I had been reading Karl Jaspers's work, and at the same time diving into Karl Friston's active inference framework. The links between the ideas of these two psychiatrists, both such innovative influences on the theories of their day, jumped out at me.`,
+    abstract:
+      'This editorial reflects on the conceptual foundations of depression, from the phenomenological framework of Karl Jaspers to the computational neuroscience of Karl Friston. It examines the tension between two modes of knowing patients—understanding (Verstehen) and explaining (Erklären)—and asks why the explanatory outputs of neuroscience research have done little to inform clinical practice. It argues that the active inference framework, with its capacity to integrate biological and psychosocial explanatory levels, offers a promising path towards bridging this gap.',
+    bibtex: `@article{davey2024understanding,
+  title={Understanding and explaining depression: From Karl Jaspers to Karl Friston},
+  author={Davey, Christopher G.},
+  journal={Australian \\& New Zealand Journal of Psychiatry},
+  volume={58},
+  number={1},
+  pages={5--9},
+  year={2024},
+  publisher={SAGE},
+  doi={10.1177/00048674231219178}
+}`,
+  },
+  {
+    id: 'davey-2023-lived-experience',
+    title: 'Lived experience and the work we do',
+    authors: ['Christopher G. Davey'],
+    journal: 'Australian & New Zealand Journal of Psychiatry',
+    year: 2023,
+    volume: '57',
+    issue: '1',
+    pages: '5–6',
+    doi: '10.1177/00048674221144890',
+    type: 'Editorial',
+    pdfFile: 'davey-2023-lived-experience.pdf',
+    overview: `I had been working with a diverse bunch of people with lived experience in different contexts (in research, clinical and  government meetings) at the time I wrote this. I was confronted at one meeting by the idea that clinicians couldn't represent clinical experience and lived experience at the same time, even if they had experienced their own mental illnesses. I have come to understand the reasons for that – lived experience experts have undertaken training and have adopted a professional role – but there is still much that can be learnt from people whose experiences span both. This article reflected on that.`,
+    abstract:
+      'This editorial reflects on the growing role of lived experience in mental health clinical practice and research. It argues that the relationship between clinicians and researchers on one side, and people with lived experience on the other, is becoming more fluid, with influence flowing both ways. It introduces two first-hand accounts by colleagues and considers how empathy and openness to the perspectives of those with lived experience can reshape mental health care.',
+    bibtex: `@article{davey2023lived,
+  title={Lived experience and the work we do},
+  author={Davey, Christopher G.},
+  journal={Australian \\& New Zealand Journal of Psychiatry},
+  volume={57},
+  number={1},
+  pages={5--6},
+  year={2023},
+  publisher={SAGE},
+  doi={10.1177/00048674221144890}
+}`,
+  },
+  {
+    id: 'davey-harrison-2022-translational-psychiatry',
+    title: 'The self on its axis: a framework for understanding depression',
+    authors: ['Christopher G. Davey', 'Ben J. Harrison'],
+    journal: 'Translational Psychiatry',
+    year: 2022,
+    volume: '12',
+    pages: '23',
+    doi: '10.1038/s41398-022-01790-8',
+    type: 'Perspective',
+    openAccess: true,
+    pdfFile: 'davey-harrison-2022-translational-psychiatry.pdf',
+    overview: 'The paper had a long gestation. Ben and I had been talking about the self and how it relates to the default mode for years, discussing how our research could be elaborated into a model of the self in depression. We eventually got to expressing that in writing: and I feel we captured the essence of those discussions in a way that makes sense of our work and (and of others).',
+    abstract:
+      'The self is experienced differently in depression. It is infused with pervasive low mood, and structured by negative self-related thoughts. The concept of the self has been difficult to define—one of the reasons it is now infrequently an object of enquiry for psychiatry—but findings from functional brain imaging and other neuroscience studies have provided new insights. They have elucidated how the self is supported by complex, hierarchical brain processes. Bodily sensations rise through the spinal cord, brainstem, and subcortical regions through to cortical networks, with the default mode network sitting at the apex, integrating interoceptive signals with information about the extended social environment. We discuss how this forms a "self axis," and demonstrate how this axis is set awry by depression. Our self-axis model of depression establishes a new perspective on the disorder.',
+    bibtex: `@article{davey2022self,
+  title={The self on its axis: a framework for understanding depression},
+  author={Davey, Christopher G. and Harrison, Ben J.},
+  journal={Translational Psychiatry},
+  volume={12},
+  pages={23},
+  year={2022},
+  publisher={Springer Nature},
+  doi={10.1038/s41398-022-01790-8}
+}`,
+  },
+  {
+    id: 'davey-2021-ketamine-mdma',
+    title:
+      'Out of the night-time and into the day: Ketamine and MDMA as therapies for mental disorders',
+    authors: ['Christopher G. Davey'],
+    journal: 'Australian & New Zealand Journal of Psychiatry',
+    year: 2021,
+    volume: '55',
+    issue: '8',
+    pages: '741–743',
+    doi: '10.1177/00048674211032112',
+    type: 'Editorial',
+    pdfFile: 'davey-2021-ketamine-mdma.pdf',
+    overview: 'I was engaged in establishing a ketamine clinic for depression at the time wrote this, and also running a ketamine trial. At the same time, the Australian regulators had downscheduled MDMA to allow it to be used to treat PTSD, and I had written a grant with my PTSD colleagues that aimed to examine how we might examine its combination with exposure therapy (not funded, unfortunately). I reflected on how quickly these drugs had moved from recreational use to clinical credibility, and wanted to capture something of that pathway.',
+    abstract:
+      'Ketamine and MDMA used to be in the news for all the wrong reasons—they were party drugs reported as presenting dangers to physical and mental well-being. Now we read about them as potential treatments for mental disorders. This editorial examines their journeys from recreational use to clinical application, considers the evidence for their therapeutic effects, and reflects on the challenges of masking, oversight, and the proper role of psychiatry in guiding their use.',
+    bibtex: `@article{davey2021ketamine,
+  title={Out of the night-time and into the day: Ketamine and MDMA as therapies for mental disorders},
+  author={Davey, Christopher G.},
+  journal={Australian \\& New Zealand Journal of Psychiatry},
+  volume={55},
+  number={8},
+  pages={741--743},
+  year={2021},
+  publisher={SAGE},
+  doi={10.1177/00048674211032112}
+}`,
+  },
+  {
+    id: 'davey-2021-wortis',
+    title: 'A journey through 20th-century psychiatry with Joseph Wortis',
+    authors: ['Christopher G. Davey'],
+    journal: 'Australian & New Zealand Journal of Psychiatry',
+    year: 2021,
+    doi: '10.1177/00048674211060003',
+    type: 'Editorial',
+    pdfFile: 'davey-2021-wortis.pdf',
+    overview: 'I had somehow come across Joseph Wortis in the months before writing this, and was fascinated by his career. He had had a brief analysis with Freud in the 1930s, and then returned to the US to become a champion of biological psychiatry – and became the inaugural editor of the journal of that name. It seemed to mirror the journey of psychiatry.',
+    abstract:
+      'Joseph Wortis was 28 years old when he engaged with Freud, then 76, in an analysis that lasted four months. Their sessions together marked a transition for 20th-century psychiatry. Wortis went on to become one of the drivers of the biological psychiatry movement, introducing new biological approaches, founding the journal Biological Psychiatry, and displacing psychoanalysis from its central position in American psychiatry. This editorial traces his journey and considers what it reveals about the tensions between biological and psychosocial poles that continue to define psychiatry today.',
+    bibtex: `@article{davey2021wortis,
+  title={A journey through 20th-century psychiatry with Joseph Wortis},
+  author={Davey, Christopher G.},
+  journal={Australian \\& New Zealand Journal of Psychiatry},
+  year={2021},
+  publisher={SAGE},
+  doi={10.1177/00048674211060003}
+}`,
+  },
+  {
+    id: 'davey-2021-psychiatry-frame',
+    title: 'Psychiatry in the frame',
+    authors: ['Christopher G. Davey'],
+    journal: 'Australian & New Zealand Journal of Psychiatry',
+    year: 2021,
+    volume: '55',
+    issue: '6',
+    pages: '531–532',
+    doi: '10.1177/00048674211020828',
+    type: 'Editorial',
+    pdfFile: 'davey-2021-psychiatry-frame.pdf',
+    overview: 'I assumed the editorship of the Australian & New Zealand Journal of Psychiatry in 2021, and this was my first editorial. I took it as an opportunity to set out my framework for understanding psychiatry. It captures the pragmatism of my clinical philosophy, and how I want to see psychiatry move on from old debates.',
+    abstract:
+      'The paper does not have an abstract.',
+    bibtex: `@article{davey2021frame,
+  title={Psychiatry in the frame},
+  author={Davey, Christopher G.},
+  journal={Australian \\& New Zealand Journal of Psychiatry},
+  volume={55},
+  number={6},
+  pages={531--532},
+  year={2021},
+  publisher={SAGE},
+  doi={10.1177/00048674211020828}
+}`,
+  },
+  {
+    id: 'davey-mcgorry-2019-lancet-psychiatry',
+    title:
+      'Early intervention for depression in young people: a blind spot in mental health care',
+    authors: ['Christopher G. Davey', 'Patrick D. McGorry'],
+    journal: 'The Lancet Psychiatry',
+    year: 2019,
+    volume: '6',
+    issue: '3',
+    pages: '267–272',
+    doi: '10.1016/S2215-0366(18)30292-X',
+    type: 'Personal View',
+    pdfFile: 'davey-mcgorry-2019-lancet-psychiatry.pdf',
+    overview: 'I was encouraged to write this article by one of my mentors, Pat McGorry. He was keen that we establish the concept of early intervention for depression in the way that he and others had for psychotic disorders. Depression is a little different because there is a long history of child psychiatrists writing about depression in adolescence. But I do think that the concept of early intervention can be usefully applied, especially to young people with severe and complex depression, who are at high risk of poor outcomes without good care.',
+    abstract:
+      'Depression is a major contributor to disability across the lifespan. As a disorder that commonly has its onset in adolescence and early adulthood, with high recurrence and persistence, it is a prime candidate for early intervention. Most early intervention efforts, however, have been confined to indicated prevention. This Personal View argues that early intervention must expand to include young people aged 12–25 who present with early episodes of full-threshold major depressive disorder, with particular attention to those with severe and complex depression who are at high risk of lifelong disabling illness.',
+    bibtex: `@article{davey2019early,
+  title={Early intervention for depression in young people: a blind spot in mental health care},
+  author={Davey, Christopher G. and McGorry, Patrick D.},
+  journal={The Lancet Psychiatry},
+  volume={6},
+  number={3},
+  pages={267--272},
+  year={2019},
+  publisher={Elsevier},
+  doi={10.1016/S2215-0366(18)30292-X}
+}`,
+  },
+  {
+    id: 'davey-harrison-2018-world-psychiatry',
+    title:
+      "The brain's center of gravity: how the default mode network helps us to understand the self",
+    authors: ['Christopher G. Davey', 'Ben J. Harrison'],
+    journal: 'World Psychiatry',
+    year: 2018,
+    volume: '17',
+    issue: '3',
+    pages: '278–279',
+    doi: '10.1002/wps.20553',
+    type: 'Commentary',
+    pdfFile: 'davey-harrison-2018-world-psychiatry.pdf',
+    overview: 'I was invited to write this article by the editor of World Psychiatry. I enjoyed the challenge of condensing the ideas about the self that Ben and I had been discussing into a concise piece.',
+    abstract:
+      "The self is an elusive concept. We have an intuitive sense of what it refers to, but it defies simple definition. This commentary argues that the default mode network—a large-scale brain network supporting self-related processing—functions as the brain's centre of gravity: a dynamic property that sums and coordinates the activity of, and interaction between, large-scale systems across the brain. The DMN acts to integrate information from self-relevant sources, including autobiographical memory and interoceptive processes, thereby supporting the flexible, adaptive sense of self from which our unified experience emerges.",
+    bibtex: `@article{davey2018brain,
+  title={The brain's center of gravity: how the default mode network helps us to understand the self},
+  author={Davey, Christopher G. and Harrison, Ben J.},
+  journal={World Psychiatry},
+  volume={17},
+  number={3},
+  pages={278--279},
+  year={2018},
+  publisher={Wiley},
+  doi={10.1002/wps.20553}
+}`,
+  },
+  {
+    id: 'davey-chanen-2016-mja',
+    title: 'The unfulfilled promise of the antidepressant medications',
+    authors: ['Christopher G. Davey', 'Andrew M. Chanen'],
+    journal: 'Medical Journal of Australia',
+    year: 2016,
+    volume: '204',
+    issue: '9',
+    pages: '348–350',
+    doi: '10.5694/mja16.00194',
+    type: 'Clinical Focus',
+    pdfFile: 'davey-chanen-2016-mja.pdf',
+    overview: `I was invited to write this article; I can’t recall why. It caused a bit of kerfuffle when it was published, because The Age newspaper in Melbourne wrote a front-page story based on it, claiming that our research showed that antidepressants didn’t work. I hadn’t written that and don’t believe it to be true (and there was no original research in the paper) – but I do wish antidepressants were better and that more people responded to them, and also that they weren’t relied on so often as the only treatment.`,
+    abstract:
+      'Antidepressants are the most commonly used medications in Australia, taken by 10% of adult Australians each day—a rate that has more than doubled since 2000—despite evidence that their effectiveness is lower than previously thought. This Clinical Focus reviews the modest overall effect sizes of antidepressants, examines the increasing power of the placebo response as a key reason for their falling effectiveness, and situates antidepressant medications within a broader treatment framework that includes psychotherapy and lifestyle strategies.',
+    bibtex: `@article{davey2016antidepressants,
+  title={The unfulfilled promise of the antidepressant medications},
+  author={Davey, Christopher G. and Chanen, Andrew M.},
+  journal={Medical Journal of Australia},
+  volume={204},
+  number={9},
+  pages={348--350},
+  year={2016},
+  publisher={AMPCo},
+  doi={10.5694/mja16.00194}
+}`,
+  },
+  {
+    id: 'davey-yucel-allen-2008-neubiorev',
+    title:
+      'The emergence of depression in adolescence: Development of the prefrontal cortex and the representation of reward',
+    authors: ['Christopher G. Davey', 'Murat Yücel', 'Nicholas B. Allen'],
+    journal: 'Neuroscience & Biobehavioral Reviews',
+    year: 2008,
+    volume: '32',
+    issue: '1',
+    pages: '1–19',
+    doi: '10.1016/j.neubiorev.2007.04.016',
+    type: 'Review',
+    pdfFile: 'davey-yucel-allen-2008-neubiorev.pdf',
+    overview: 'I wrote this while I was doing my PhD, and drew on ideas that one of my supervisors, Nick Allen, was keen on. This was the theory that depression was related to reduced capacity to represent and experience reward. The article argues that the capacity to represent reward into the future, especially in the context of our social relationships, emerges in adolescence, around the same time that depression starts to increase in prevalence. It has occurred to me only recently that I have arrived at similar ideas in grappling with active inference: depression seems to involve a difficulty in representing the future as having anything positive in it.',
+    abstract:
+      'Adolescent development is accompanied by the emergence of a population-wide increase in vulnerability to depression that is maintained through adulthood. We provide a model for understanding how this vulnerability arises, and why depression is so often precipitated by social rejection or loss of status during this phase. There is substantial remodelling and maturation of the dopaminergic reward system and the prefrontal cortex during adolescence, coinciding with the adolescent entering the complex world of adult peer and romantic relationships, where the rewards that can be obtained—belonging, romantic love, status and agency—are abstract and temporally distant. We hypothesize that when these distal rewards are frustrated they suppress the reward system, and that when such suppression is extensive and occurs for long enough, the clinical picture that results is one of depression.',
+    bibtex: `@article{davey2008emergence,
+  title={The emergence of depression in adolescence: Development of the prefrontal cortex and the representation of reward},
+  author={Davey, Christopher G. and Y{\\"{u}}cel, Murat and Allen, Nicholas B.},
+  journal={Neuroscience \\& Biobehavioral Reviews},
+  volume={32},
+  number={1},
+  pages={1--19},
+  year={2008},
+  publisher={Elsevier},
+  doi={10.1016/j.neubiorev.2007.04.016}
+}`,
+  },
+]

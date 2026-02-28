@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# build
+*.tsbuildinfo
+
+# misc
+.DS_Store
+*.pem
+
+# env
+.env*.local
+
+# source PDFs (originals in root — renamed copies are in public/papers/)
+/*.pdf
+
+# IDE
+.vscode/
+*.code-workspace
+
+# claude code settings
+.claude/
+
+# source images
+DSCF*.jpg
