@@ -16,7 +16,7 @@ export interface Paper {
   issue?: string
   pages?: string
   doi: string
-  abstract: string
+  abstract?: string
   overview: string
   type: PaperType
   pdfFile: string
@@ -93,8 +93,6 @@ export const papers: Paper[] = [
     type: 'Editorial',
     pdfFile: 'davey-2024-jaspers-friston.pdf',
     overview: `As editor of the Australian & New Zealand Journal of Psychiatry, I rotated the task of writing the editorials among the editors. Leading up to this editorial, I had decided to step down from the editorship, and this was to be my last one. The deadline for it was shortly after I had given the Beattie Smith lecture at the University of Melbourne, and I thought it was a good idea to use my lecture notes for the piece. It was perhaps a little self-indulgent to publish my lecture, but I am glad I took the opportunity. I had been reading Karl Jaspers's work, and at the same time diving into Karl Friston's active inference framework. The links between the ideas of these two psychiatrists, both such innovative influences on the theories of their day, jumped out at me.`,
-    abstract:
-      'This editorial reflects on the conceptual foundations of depression, from the phenomenological framework of Karl Jaspers to the computational neuroscience of Karl Friston. It examines the tension between two modes of knowing patients—understanding (Verstehen) and explaining (Erklären)—and asks why the explanatory outputs of neuroscience research have done little to inform clinical practice. It argues that the active inference framework, with its capacity to integrate biological and psychosocial explanatory levels, offers a promising path towards bridging this gap.',
     bibtex: `@article{davey2024understanding,
   title={Understanding and explaining depression: From Karl Jaspers to Karl Friston},
   author={Davey, Christopher G.},
@@ -120,8 +118,6 @@ export const papers: Paper[] = [
     type: 'Editorial',
     pdfFile: 'davey-2023-lived-experience.pdf',
     overview: `I had been working with a diverse bunch of people with lived experience in different contexts (in research, clinical and  government meetings) at the time I wrote this. I was confronted at one meeting by the idea that clinicians couldn't represent clinical experience and lived experience at the same time, even if they had experienced their own mental illnesses. I have come to understand the reasons for that – lived experience experts have undertaken training and have adopted a professional role – but there is still much that can be learnt from people whose experiences span both. This article reflected on that.`,
-    abstract:
-      'This editorial reflects on the growing role of lived experience in mental health clinical practice and research. It argues that the relationship between clinicians and researchers on one side, and people with lived experience on the other, is becoming more fluid, with influence flowing both ways. It introduces two first-hand accounts by colleagues and considers how empathy and openness to the perspectives of those with lived experience can reshape mental health care.',
     bibtex: `@article{davey2023lived,
   title={Lived experience and the work we do},
   author={Davey, Christopher G.},
@@ -174,8 +170,6 @@ export const papers: Paper[] = [
     type: 'Editorial',
     pdfFile: 'davey-2021-ketamine-mdma.pdf',
     overview: 'I was engaged in establishing a ketamine clinic for depression at the time wrote this, and also running a ketamine trial. At the same time, the Australian regulators had downscheduled MDMA to allow it to be used to treat PTSD, and I had written a grant with my PTSD colleagues that aimed to examine how we might examine its combination with exposure therapy (not funded, unfortunately). I reflected on how quickly these drugs had moved from recreational use to clinical credibility, and wanted to capture something of that pathway.',
-    abstract:
-      'Ketamine and MDMA used to be in the news for all the wrong reasons—they were party drugs reported as presenting dangers to physical and mental well-being. Now we read about them as potential treatments for mental disorders. This editorial examines their journeys from recreational use to clinical application, considers the evidence for their therapeutic effects, and reflects on the challenges of masking, oversight, and the proper role of psychiatry in guiding their use.',
     bibtex: `@article{davey2021ketamine,
   title={Out of the night-time and into the day: Ketamine and MDMA as therapies for mental disorders},
   author={Davey, Christopher G.},
@@ -198,8 +192,6 @@ export const papers: Paper[] = [
     type: 'Editorial',
     pdfFile: 'davey-2021-wortis.pdf',
     overview: 'I had somehow come across Joseph Wortis in the months before writing this, and was fascinated by his career. He had had a brief analysis with Freud in the 1930s, and then returned to the US to become a champion of biological psychiatry – and became the inaugural editor of the journal of that name. It seemed to mirror the journey of psychiatry.',
-    abstract:
-      'Joseph Wortis was 28 years old when he engaged with Freud, then 76, in an analysis that lasted four months. Their sessions together marked a transition for 20th-century psychiatry. Wortis went on to become one of the drivers of the biological psychiatry movement, introducing new biological approaches, founding the journal Biological Psychiatry, and displacing psychoanalysis from its central position in American psychiatry. This editorial traces his journey and considers what it reveals about the tensions between biological and psychosocial poles that continue to define psychiatry today.',
     bibtex: `@article{davey2021wortis,
   title={A journey through 20th-century psychiatry with Joseph Wortis},
   author={Davey, Christopher G.},
@@ -222,8 +214,6 @@ export const papers: Paper[] = [
     type: 'Editorial',
     pdfFile: 'davey-2021-psychiatry-frame.pdf',
     overview: 'I assumed the editorship of the Australian & New Zealand Journal of Psychiatry in 2021, and this was my first editorial. I took it as an opportunity to set out my framework for understanding psychiatry. It captures the pragmatism of my clinical philosophy, and how I want to see psychiatry move on from old debates.',
-    abstract:
-      'The paper does not have an abstract.',
     bibtex: `@article{davey2021frame,
   title={Psychiatry in the frame},
   author={Davey, Christopher G.},
@@ -278,8 +268,6 @@ export const papers: Paper[] = [
     type: 'Commentary',
     pdfFile: 'davey-harrison-2018-world-psychiatry.pdf',
     overview: 'I was invited to write this article by the editor of World Psychiatry. I enjoyed the challenge of condensing the ideas about the self that Ben and I had been discussing into a concise piece.',
-    abstract:
-      "The self is an elusive concept. We have an intuitive sense of what it refers to, but it defies simple definition. This commentary argues that the default mode network—a large-scale brain network supporting self-related processing—functions as the brain's centre of gravity: a dynamic property that sums and coordinates the activity of, and interaction between, large-scale systems across the brain. The DMN acts to integrate information from self-relevant sources, including autobiographical memory and interoceptive processes, thereby supporting the flexible, adaptive sense of self from which our unified experience emerges.",
     bibtex: `@article{davey2018brain,
   title={The brain's center of gravity: how the default mode network helps us to understand the self},
   author={Davey, Christopher G. and Harrison, Ben J.},
@@ -305,8 +293,6 @@ export const papers: Paper[] = [
     type: 'Clinical Focus',
     pdfFile: 'davey-chanen-2016-mja.pdf',
     overview: `I was invited to write this article; I can’t recall why. It caused a bit of kerfuffle when it was published, because The Age newspaper in Melbourne wrote a front-page story based on it, claiming that our research showed that antidepressants didn’t work. I hadn’t written that and don’t believe it to be true (and there was no original research in the paper) – but I do wish antidepressants were better and that more people responded to them, and also that they weren’t relied on so often as the only treatment.`,
-    abstract:
-      'Antidepressants are the most commonly used medications in Australia, taken by 10% of adult Australians each day—a rate that has more than doubled since 2000—despite evidence that their effectiveness is lower than previously thought. This Clinical Focus reviews the modest overall effect sizes of antidepressants, examines the increasing power of the placebo response as a key reason for their falling effectiveness, and situates antidepressant medications within a broader treatment framework that includes psychotherapy and lifestyle strategies.',
     bibtex: `@article{davey2016antidepressants,
   title={The unfulfilled promise of the antidepressant medications},
   author={Davey, Christopher G. and Chanen, Andrew M.},

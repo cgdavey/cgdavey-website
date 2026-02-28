@@ -81,12 +81,14 @@ export default function PaperCard({ paper }: { paper: Paper }) {
 
       {/* Action buttons */}
       <div className="flex flex-wrap gap-2 mt-4">
-        <button
-          onClick={toggleAbstract}
-          className="text-xs text-slate-600 hover:text-slate-900 border border-slate-200 hover:border-slate-300 bg-white px-3 py-1.5 rounded-lg transition-colors"
-        >
-          {showAbstract ? 'Hide abstract' : 'Abstract'}
-        </button>
+        {paper.abstract && (
+          <button
+            onClick={toggleAbstract}
+            className="text-xs text-slate-600 hover:text-slate-900 border border-slate-200 hover:border-slate-300 bg-white px-3 py-1.5 rounded-lg transition-colors"
+          >
+            {showAbstract ? 'Hide abstract' : 'Abstract'}
+          </button>
+        )}
         <button
           onClick={toggleBibtex}
           className="text-xs text-slate-600 hover:text-slate-900 border border-slate-200 hover:border-slate-300 bg-white px-3 py-1.5 rounded-lg transition-colors"
